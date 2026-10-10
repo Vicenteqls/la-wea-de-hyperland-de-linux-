@@ -1,0 +1,29 @@
+───────── Agnes Tachyon Overlay ─────────
+windowrule {
+name = "agnes_overlay"
+    match:title = ^(agnes-tachyon)$
+float = on
+pin = on
+no_initial_focus = on
+no_shadow = on
+border_size = 3
+move = 20 20
+}
+~/.config/hypr/agnes.sh
+#!/bin/bash
+
+mpv --loop \
+    --no-audio \
+    --no-border \
+    --title="agnes-tachyon" \
+    --geometry=300x300+20+20 \
+    --ontop \
+    --no-osc \
+    --no-input-default-bindings \
+    ~/Videos/agnes_tachyon.gif &
+
+
+y este lo creas llamado agnes.sh
+
+
+https://tenor.com/es-CL/view/uma-musume-meep-low-cortisol-dance-chibi-gif-17107758709618840273
